@@ -1,13 +1,15 @@
 #include <stdio.h>
-void recive(char n) {
-    printf("Value Recive From Main:%c", n);
+void recive(int n) {
+   if(n<0)printf("Negative"); 
+   else if(n>0)printf("Positive");
+   else printf("Zero");
 }
 
 int main() {
 
-    char x;
+    int x;
     printf("Enter Value :");
-    scanf("%c", &x);
+    scanf("%d", &x);
     recive(x);
     return 0;
 }
