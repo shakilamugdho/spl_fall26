@@ -1,15 +1,7 @@
 #include <stdio.h>
-void recive(int n) {
-   if(n<0)printf("Negative"); 
-   else if(n>0)printf("Positive");
-   else printf("Zero");
-}
 
 int main() {
+    printf("Hello World! If it works, don't touch it.");
 
-    int x;
-    printf("Enter Value :");
-    scanf("%d", &x);
-    recive(x);
     return 0;
 }
