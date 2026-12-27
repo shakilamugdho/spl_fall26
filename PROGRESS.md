@@ -3,10 +3,10 @@
 
 | Week | Practice | Error Log | Reflection |
 |---|---|---|---|
-| Week 01 | [ ] | [ ] | [ ] |
-| Week 02 | [ ] | [ ] | [ ] |
-| Week 03 | [ ] | [ ] | [ ] |
-| Week 04 | [ ] | [ ] | [ ] |
+| Week 01 | [ Hard copy] | [ ] | [ ] |
+| Week 02 | [ Hard copy ] | [ ] | [ ] |
+| Week 03 | [  Hard copy] | [ ] | [ ] |
+| Week 04 | [ Hard copy ] | [ ] | [ ] |
 | Week 05 | [ ] | [ ] | [ ] |
 | Week 06 | [ ] | [ ] | [ ] |
 | Week 07 | [ ] | [ ] | [ ] |
